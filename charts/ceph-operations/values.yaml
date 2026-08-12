@@ -24,6 +24,7 @@ prometheusRules:
     pgr: true
     pools: true
     rados: true
+    rgw: true
     customrules: true
     absentMetrics: true
 
@@ -32,6 +33,10 @@ prometheusRules:
     CephNodeInconsistentMTU: true
     CephAPodNodePGImbalance: true
     CephStorageNodePGImbalance: true
+    # RGW alerts pending threshold validation
+    RGWHighLatency: true
+    RGWUnbalancedLoad: true
+    RGWHighBytesSent: true
 
   ## Label selectors for the Prometheus rules to be picked up by Prometheus.
   ruleSelectors:
